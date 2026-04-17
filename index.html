@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dessau Verkehr – Mobilität einfach gemacht</title>
+
+<style>
+:root {
+  --primary: #005ea5;
+  --accent: #ffcc00;
+  --bg: #f5f7fa;
+  --text: #1a1a1a;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+a {
+  text-decoration: none;
+  color: var(--primary);
+}
+
+a:focus, button:focus, input:focus {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Header */
+header {
+  background: white;
+  padding: 1rem;
+  border-bottom: 2px solid #ddd;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  padding: 0;
+}
+
+nav li {
+  display: inline;
+}
+
+/* Hero Search */
+.hero {
+  background: var(--primary);
+  color: white;
+  padding: 2rem;
+}
+
+.search-box {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  max-width: 600px;
+}
+
+.search-box input,
+.search-box button {
+  width: 100%;
+  padding: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+.search-box button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #004b85;
+}
+
+/* Sections */
+section {
+  padding: 2rem 1rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.alert {
+  background: #fff3cd;
+  border-left: 5px solid var(--accent);
+  padding: 1rem;
+}
+
+/* Footer */
+footer {
+  background: #222;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  nav ul {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav aria-label="Hauptnavigation">
+    <strong>DVV Dessau</strong>
+    <ul>
+      <li><a href="#fahrplan">Fahrplan</a></li>
+      <li><a href="#tickets">Tickets</a></li>
+      <li><a href="#stoerungen">Störungen</a></li>
+      <li><a href="#service">Service</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" aria-labelledby="suche-heading">
+  <h1 id="suche-heading">Verbindung finden</h1>
+
+  <div class="search-box" role="search">
+    <label for="from">Start</label>
+    <input id="from" type="text" placeholder="Startort eingeben">
+
+    <label for="to">Ziel</label>
+    <input id="to" type="text" placeholder="Ziel eingeben">
+
+    <button>Verbindung suchen</button>
+    <button>Ticket kaufen</button>
+  </div>
+</section>
+
+<section id="stoerungen" aria-labelledby="stoerungen-heading">
+  <h2 id="stoerungen-heading">Aktuelle Verkehrsmeldungen</h2>
+  <div class="alert" role="alert">
+    Linie 3: Umleitung wegen Baustelle<br>
+    Bus 12: Verspätung ca. 10 Minuten
+  </div>
+</section>
+
+<section aria-labelledby="quick-heading">
+  <h2 id="quick-heading">Schnellzugriff</h2>
+  <div class="cards">
+    <div class="card"><a href="#">Linienplan</a></div>
+    <div class="card"><a href="#">Tickets</a></div>
+    <div class="card"><a href="#">Haltestellen</a></div>
+    <div class="card"><a href="#">Barrierefreiheit</a></div>
+  </div>
+</section>
+
+<section aria-labelledby="karte-heading">
+  <h2 id="karte-heading">Karte</h2>
+  <p>Interaktive Karte wird hier eingebunden.</p>
+</section>
+
+<section id="tickets" aria-labelledby="tickets-heading">
+  <h2 id="tickets-heading">Tickets & Tarife</h2>
+  <ul>
+    <li>Deutschlandticket</li>
+    <li>Einzelfahrschein</li>
+    <li>Tageskarte</li>
+  </ul>
+</section>
+
+<section id="service" aria-labelledby="service-heading">
+  <h2 id="service-heading">Service</h2>
+  <ul>
+    <li>Fundbüro</li>
+    <li>Abo-Service</li>
+    <li>Kontakt</li>
+  </ul>
+</section>
+
+</main>
+
+<footer>
+  <p>© DVV Dessau – Mobilität für alle</p>
+  <a href="#">Impressum</a> | <a href="#">Datenschutz</a>
+</footer>
+
+</body>
+</html>
